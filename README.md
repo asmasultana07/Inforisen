@@ -4,10 +4,9 @@ A responsive frontend landing page for **Inforisen**, built with Next.js, React,
 
 ## Tech Stack
 
-- **Next.js** `16.5.1` (App Router + Turbopack)
+- **Next.js** `16.5.1`  
 - **React** `19.3.1`
-- **Tailwind CSS** `4.3.3` (`@tailwindcss/turbopack`)
-- **ESLint** `^9.39.5` (`eslint-config-next`)
+- **Tailwind CSS** `4.3.3`  
 
 ## Getting Started
 
@@ -39,7 +38,7 @@ A responsive frontend landing page for **Inforisen**, built with Next.js, React,
 inforisen/
 ├── public/
 │   ├── asset/            # Hero graphics, platform icons, and advantage icons
-│   └── pages/            # Reference Figma section screenshots (aHOME.PNG – rFOOTER.PNG)
+│   └── pages/             
 └── src/
     ├── app/
     │   ├── globals.css   # Tailwind CSS import, custom animations, and utilities
@@ -71,13 +70,5 @@ inforisen/
         └── landingData.js # Centralized copy, stats, services, FAQs, and payment lists
 ```
 
-## Key Features
 
 - **Responsive Design**: Adapts cleanly across mobile, tablet, and desktop screens, including a collapsible mobile navigation menu.
-- **Interactive UI**:
-  - 13-platform SMM service tab switcher (`SmmServices`)
-  - Key features carousel (`KeyFeatures`)
-  - Expandable orange accordions for benefits and FAQs (`BenefitsAccordion`, `FaqSection`)
-  - Interactive testimonial slider (`TestimonialsSlider`)
-  - Sign In / Sign Up / Contact / Blog preview modal (`AuthModal`)
-  - Scroll-triggered reveal animations and animated stat counters (`Reveal`, `GlobalPlatform`)
