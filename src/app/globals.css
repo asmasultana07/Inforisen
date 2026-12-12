@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-inter: var(--font-inter);
+  --font-geist: var(--font-geist);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: #000000;
+  color: #f7f2f2;
+  font-family: var(--font-geist), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes orbitDot {
+  0% {
+    transform: translateX(-18px) scale(0.95);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateX(18px) scale(1.15);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-18px) scale(0.95);
+    opacity: 0.55;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4.5s ease-in-out infinite;
+}
+
+.animate-orbit-dot {
+  animation: orbitDot 4s ease-in-out infinite;
+}
+
+.diamond-card-pattern {
+  background-color: #141110;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(255, 139, 68, 0.08), transparent 65%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.022) 0px,
+      rgba(255, 255, 255, 0.022) 1px,
+      transparent 1px,
+      transparent 16px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.022) 0px,
+      rgba(255, 255, 255, 0.022) 1px,
+      transparent 1px,
+      transparent 16px
+    );
+}
+
+.footer-outline-wordmark {
+  -webkit-text-stroke: 1.5px rgba(255, 149, 82, 0.42);
+  color: transparent;
+}
+
+.nav-outline-wordmark {
+  -webkit-text-stroke: 1px rgba(255, 149, 82, 0.48);
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .animate-pulse-glow,
+  .animate-orbit-dot {
+    animation: none;
+  }
+}
